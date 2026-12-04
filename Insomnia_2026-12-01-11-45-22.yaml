@@ -1,0 +1,674 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: note_vault
+meta:
+  id: wrk_cd10926a6c084c5ea174c12640407b49
+  created: 1794119154262
+  modified: 1794119154262
+  description: ""
+collection:
+  - name: Health Checks
+    meta:
+      id: fld_1af3f6564ce048cb964ee7d04c3fabac
+      created: 1794119162074
+      modified: 1794119162074
+      sortKey: -1794119162074
+      description: ""
+    children:
+      - url: 127.0.0.1:8000/health/db
+        name: db health
+        meta:
+          id: req_fa4512694c7b4d59950970ac6b65ecb1
+          created: 1794119164976
+          modified: 1794134517719
+          isPrivate: false
+          description: ""
+          sortKey: -1794119164976
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: 127.0.0.1:8000/health
+        name: app health
+        meta:
+          id: req_4aa066a4b8c4452682290c6eb7a43d34
+          created: 1794134514168
+          modified: 1794134759776
+          isPrivate: false
+          description: ""
+          sortKey: -1794134514168
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: 127.0.0.1:8000
+        name: msg check
+        meta:
+          id: req_5ddfcce60c9e4892b105501e3a66039a
+          created: 1794134780793
+          modified: 1795497206409
+          isPrivate: false
+          description: ""
+          sortKey: -1794134514268
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: 127.0.0.1:8000/docs
+        name: swagger_ui
+        meta:
+          id: req_4c69647d465246ca97094f77333064a7
+          created: 1795497229498
+          modified: 1795757286282
+          isPrivate: false
+          description: ""
+          sortKey: -1795497229498
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://127.0.0.1:8000/openapi.json
+        name: openapi
+        meta:
+          id: req_5d15d22957f8416092a2b1bb85229905
+          created: 1795497308124
+          modified: 1795497316917
+          isPrivate: false
+          description: ""
+          sortKey: -1795497308124
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Notes
+    meta:
+      id: fld_a08fcac1a57d4111ad56a581d09e8351
+      created: 1795617087083
+      modified: 1795617087083
+      sortKey: -1795617087083
+      description: ""
+    children:
+      - url: http://127.0.0.1:8000/notes/7
+        name: New Request
+        meta:
+          id: req_d09e5a70040042c18ce20a7ad2615381
+          created: 1795617283223
+          modified: 1796105569019
+          isPrivate: false
+          description: ""
+          sortKey: -1795617283223
+        method: DELETE
+        authentication:
+          type: bearer
+          token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaWF0IjoxNzk2MTA1NDM1LCJleHAiOjE3OTYxMDU3MzV9.o57yHHL5FzRyHgI43wY6B91KQJj5FS60mHe6nO6KioE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - name: CreateNotes
+        meta:
+          id: fld_47057fafe22244edadf343c0a1e92ca5
+          created: 1795617595397
+          modified: 1795618005681
+          sortKey: -1795617830838
+          description: ""
+        children:
+          - url: http://127.0.0.1:8000/notes
+            name: CreateNotesFull
+            meta:
+              id: req_3a706b39ac5d427e8fd062df1a777d9b
+              created: 1795617287223
+              modified: 1796102736309
+              isPrivate: false
+              description: ""
+              sortKey: -1795617598059
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"title": "FastAPI basics",
+                	"content": "Path, query, body, Depends",
+                	"is_pinned": true
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            authentication:
+              type: bearer
+              token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaWF0IjoxNzk2MTAyNTE2LCJleHAiOjE3OTYxMDI4MTZ9.c6_2E-qzkwVY7YgoBQ_0TEoLDv2gr_GkoUzo-QK8YFM
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://127.0.0.1:8000/notes
+            name: CreateNotesPartial
+            meta:
+              id: req_5723009ee8964248923f8265b9804516
+              created: 1795617585749
+              modified: 1796024848041
+              isPrivate: false
+              description: ""
+              sortKey: -1795617597959
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"title": "MySQL tips",
+                	"content": "Indexes are B+trees"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            authentication:
+              type: bearer
+              token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaWF0IjoxNzk2MDI0NTg4LCJleHAiOjE3OTYwMjQ4ODh9.YCdPG39XNKrtVWov7w3uWhk2sU_N2WDV7qzbTKS1UeE
+              prefix: ""
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://127.0.0.1:8000/notes
+            name: CreateBlankNote
+            meta:
+              id: req_364176ed419f44aeafb615b8b35c7804
+              created: 1795617648372
+              modified: 1796102042225
+              isPrivate: false
+              description: ""
+              sortKey: -1795617597859
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"title": "Only a title"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            authentication:
+              type: bearer
+              token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaWF0IjoxNzk2MTAyMDI4LCJleHAiOjE3OTYxMDIzMjh9.sSR0mkIuGDYpKhZ_HGrtfhMzcZmTn9pPKsWiJItW5Po
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://127.0.0.1:8000/notes
+            name: CreateInvalidNote
+            meta:
+              id: req_be9a93a29342489d85c359c7447f412a
+              created: 1795753440688
+              modified: 1796102532829
+              isPrivate: false
+              description: ""
+              sortKey: -1795617440541
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            authentication:
+              type: bearer
+              token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaWF0IjoxNzk2MTAyNTE2LCJleHAiOjE3OTYxMDI4MTZ9.c6_2E-qzkwVY7YgoBQ_0TEoLDv2gr_GkoUzo-QK8YFM
+              prefix: ""
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://127.0.0.1:8000/notes
+            name: CreateInvalidNote
+            meta:
+              id: req_2507d7e69dc04f2b917b1514eb6f6710
+              created: 1795753556394
+              modified: 1795753564441
+              isPrivate: false
+              description: ""
+              sortKey: -1795617361882
+            method: POST
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: GetNotes
+        meta:
+          id: fld_26f423625d234563b27b4d1ab4501eaf
+          created: 1795617685537
+          modified: 1795618007612
+          sortKey: -1795617830788
+          description: ""
+        children:
+          - url: http://127.0.0.1:8000/notes/
+            name: GetNotes
+            meta:
+              id: req_53ce58f0e56a4dc88a60fc5ec3c8087e
+              created: 1795617393650
+              modified: 1796102603250
+              isPrivate: false
+              description: ""
+              sortKey: -1795617688703
+            method: GET
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+            authentication:
+              type: bearer
+              token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaWF0IjoxNzk2MTAyNTE2LCJleHAiOjE3OTYxMDI4MTZ9.c6_2E-qzkwVY7YgoBQ_0TEoLDv2gr_GkoUzo-QK8YFM
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://127.0.0.1:8000/notes/9
+            name: GetNotesForNoteID
+            meta:
+              id: req_1ac9e62461fd42a6accfe4c90313a968
+              created: 1795617515591
+              modified: 1796105131193
+              isPrivate: false
+              description: ""
+              sortKey: -1795617688603
+            method: GET
+            authentication:
+              type: bearer
+              token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaWF0IjoxNzk2MTA1MTA5LCJleHAiOjE3OTYxMDU0MDl9.xwqSSHYu9bXHB7twR6TmAswSnmVyNePUnmKFFYmDo-A
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://127.0.0.1:8000/notes/55
+            name: GetNonExistingNotes
+            meta:
+              id: req_bb32b4b236d64a1ab5955a496fd6d93e
+              created: 1795617758834
+              modified: 1796105144149
+              isPrivate: false
+              description: ""
+              sortKey: -1795617643331
+            method: GET
+            authentication:
+              type: bearer
+              token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaWF0IjoxNzk2MTA1MTA5LCJleHAiOjE3OTYxMDU0MDl9.xwqSSHYu9bXHB7twR6TmAswSnmVyNePUnmKFFYmDo-A
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://127.0.0.1:8000/notes/DA
+            name: GetNotesForAInvalidInput
+            meta:
+              id: req_d109996fb1e74d01a99133d0aa1346dc
+              created: 1795753784991
+              modified: 1796105309723
+              isPrivate: false
+              description: ""
+              sortKey: -1795617643231
+            method: GET
+            authentication:
+              type: bearer
+              token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaWF0IjoxNzk2MTA1MTA5LCJleHAiOjE3OTYxMDU0MDl9.xwqSSHYu9bXHB7twR6TmAswSnmVyNePUnmKFFYmDo-A
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: TweakNotes
+        meta:
+          id: fld_702c9f2d6139477ba55294ff5b593ee0
+          created: 1795617830738
+          modified: 1795617951858
+          sortKey: -1795617830738
+          description: ""
+        children:
+          - url: http://127.0.0.1:8000/notes/9
+            name: PartialUpdate
+            meta:
+              id: req_2a04175e955643919188e5640eda1ce6
+              created: 1795617819735
+              modified: 1796105493673
+              isPrivate: false
+              description: ""
+              sortKey: -1795617832906
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"is_pinned": false
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            authentication:
+              type: bearer
+              token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaWF0IjoxNzk2MTA1NDM1LCJleHAiOjE3OTYxMDU3MzV9.o57yHHL5FzRyHgI43wY6B91KQJj5FS60mHe6nO6KioE
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://127.0.0.1:8000/notes/7
+            name: FulUpdate
+            meta:
+              id: req_e570e730fb714728bbb996d04df99c78
+              created: 1795617896173
+              modified: 1796105379527
+              isPrivate: false
+              description: ""
+              sortKey: -1795617833006
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"title": "MySQL tips (updated)",
+                	"content": "B+tree leaves are linked"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            authentication:
+              type: bearer
+              token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaWF0IjoxNzk2MTA1MTA5LCJleHAiOjE3OTYxMDU0MDl9.xwqSSHYu9bXHB7twR6TmAswSnmVyNePUnmKFFYmDo-A
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://127.0.0.1:8000/notes/16
+            name: UpdateNonExistingNote
+            meta:
+              id: req_adbee5096f9c48f69cfe8aee2f057ef3
+              created: 1795753988558
+              modified: 1796105524610
+              isPrivate: false
+              description: ""
+              sortKey: -1795617760804.5
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"is_pinned": true
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://127.0.0.1:8000/notes/7
+            name: BadUpdate
+            meta:
+              id: req_a59d689650e94c42b804d7adba27b3fc
+              created: 1795754024735
+              modified: 1796105536051
+              isPrivate: false
+              description: ""
+              sortKey: -1795617832956
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |-
+                {
+
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            authentication:
+              type: bearer
+              token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyIiwiaWF0IjoxNzk2MTA1NDM1LCJleHAiOjE3OTYxMDU3MzV9.o57yHHL5FzRyHgI43wY6B91KQJj5FS60mHe6nO6KioE
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: DeleteNotes
+        meta:
+          id: fld_97a4cd9e8d9a448095924af2aebaa458
+          created: 1795617962415
+          modified: 1795618003875
+          sortKey: -1795617484380
+          description: ""
+        children:
+          - url: http://127.0.0.1:8000/notes/1
+            name: DeleteAValidNote
+            meta:
+              id: req_85458c60002c448ab472519d452ca4a5
+              created: 1795617968535
+              modified: 1795754142733
+              isPrivate: false
+              description: ""
+              sortKey: -1795617966091
+            method: DELETE
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+  - name: Auth
+    meta:
+      id: fld_f3778d7eee104b708c5e5c38d788a9c9
+      created: 1795815974833
+      modified: 1795815974833
+      sortKey: -1795815974833
+      description: ""
+    children:
+      - url: http://127.0.0.1:8000/auth/register
+        name: Register
+        meta:
+          id: req_0adc5602aeab4fe1a99b71a039c6e7ec
+          created: 1795815981691
+          modified: 1796100845432
+          isPrivate: false
+          description: ""
+          sortKey: -1795815978553
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"email": "suamnshekhar1694698@gmail.com",
+            	"name": "SUMAN",
+            	"password": "suman123"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://127.0.0.1:8000/auth/login
+        name: Login Incorrect
+        meta:
+          id: req_ad4c18278a944ec4a480c56a51f16bbe
+          created: 1795816053582
+          modified: 1796101551821
+          isPrivate: false
+          description: ""
+          sortKey: -1795815978503
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"email": "hi.sumanshekhar@gmail.com",
+            	"password": "suman123"
+            }
+
+            username=hello@sumanshekhar.com&password=suman123
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://127.0.0.1:8000/auth/login
+        name: Login Correct
+        meta:
+          id: req_65a3b7fe08fa42eabec3b4336d46350e
+          created: 1795816177021
+          modified: 1796105107166
+          isPrivate: false
+          description: ""
+          sortKey: -1795815978653
+        method: POST
+        body:
+          mimeType: application/x-www-form-urlencoded
+          params:
+            - name: username
+              value: hello@sumanshekhar.com
+              multiline: false
+              fileName: sumanshekhar.com
+              type: text
+            - name: password
+              value: suman123
+        headers:
+          - name: Content-Type
+            value: application/x-www-form-urlencoded
+        authentication:
+          type: none
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: ""
+        name: New Request
+        meta:
+          id: req_4f2043199bb649fe8e03d9d72bf8c3f5
+          created: 1796024317509
+          modified: 1796024337153
+          isPrivate: false
+          description: ""
+          sortKey: -1796024317509
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_d9d5f9501de4b08400b3698b7a80fc240e0418c3
+    created: 1794119154302
+    modified: 1794119154302
+environments:
+  name: Base Environment
+  meta:
+    id: env_d9d5f9501de4b08400b3698b7a80fc240e0418c3
+    created: 1794119154289
+    modified: 1794119154289
+    isPrivate: false
